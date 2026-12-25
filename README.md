@@ -59,27 +59,6 @@ Estou direcionando minha carreira para **engenharia de software backend com Go**
 
 Também possuo experiência com integrações envolvendo **GitHub, ServiceNow, JFrog Artifactory, Axway, LDAP, AWS e Azure**, além de pipelines de CI/CD, SonarQube e Nexus.
 
-## Formação
-
-**Bacharelado em Ciência da Computação**  
-Universidade Católica de Pernambuco — UNICAP  
-
-**Formação complementar em Segurança de Redes Automotivas**  
-Centro de Informática da Universidade Federal de Pernambuco — UFPE
-
-## Certificações
-
-- **OpenAI API Deployment Practitioner** — OpenAI
-- **GenAI Academy: Green Belt** — NTT DATA Inc.
-
-## Interesses profissionais
-
-- Desenvolvimento backend com Go
-- APIs REST e integrações entre sistemas
-- Arquitetura e design de software
-- Ferramentas CLI e TUI
-- Automação de processos
-- Confiabilidade e evolução de sistemas
 ---
 
 <div align="center">
